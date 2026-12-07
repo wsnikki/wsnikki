@@ -13,6 +13,7 @@ I build tools that make operational data mean what it says: knowledge graphs, da
 ## Open-source work
 
 - **EU Agency for Railways, ERA ontology**: [seven validation rules that could never fire](https://gitlab.com/era-europa-eu/public/interoperable-data-programme/era-ontology/era-ontology/-/work_items/550), found by running them against the live rail graph.
+- **Industrial Ontologies Foundry, maintenance ontology**: [reasoner evidence that two "disconnected" axioms are valid general class axioms](https://github.com/iofoundry/ontology/issues/86#issuecomment-7488697819), a check of all 80 modules, and [a fix to the annotations that document them](https://github.com/iofoundry/ontology/pull/149).
 - **Open Library**: [an import rule that creates duplicate works](https://github.com/internetarchive/openlibrary/issues/14939), with live cases and a failing test, and [26 duplicate works reported for merging](https://github.com/internetarchive/openlibrary-librarians/issues/87).
 - **PUDL (US energy data)**: [validation tests for utility plant totals](https://github.com/catalyst-cooperative/pudl/issues/5154#issuecomment-7438524347), proposed with results on the nightly build.
 - **LinkML**: [a failing step in the custom documentation guide, with the fix](https://github.com/linkml/linkml/pull/3976#issuecomment-7438553067).
